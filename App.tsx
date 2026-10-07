@@ -26,10 +26,10 @@ import { SectionHeading } from './components/SectionHeading';
 // Asegúrate de que sean enlaces directos a la imagen.
 
 // 1. Imagen de la sección "Quiénes Somos"
-const ABOUT_IMAGE_URL = "https://www.ielujo.com/wp-content/uploads/2025/12/IMG_20251120_103731-scaled.jpg"; 
+const ABOUT_IMAGE_URL = "/images/about-formacion-ejecutiva.jpg"; 
 
 // 2. Imagen de fondo de la portada principal (Hero)
-const HERO_IMAGE_URL = "https://www.ielujo.com/wp-content/uploads/2025/12/Traveliz1-1.jpg";
+const HERO_IMAGE_URL = "/images/hero-traveliz.jpg";
 
 
 // --- Components defined inline for file efficiency, but organized ---
