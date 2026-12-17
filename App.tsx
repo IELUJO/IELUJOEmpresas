@@ -103,7 +103,7 @@ const Navbar = () => {
             </a>
           ))}
           <a 
-            href="https://wa.me/525579798650" 
+            href="https://wa.me/525561039849" 
             target="_blank" 
             rel="noopener noreferrer"
           >
@@ -131,7 +131,7 @@ const Navbar = () => {
             </a>
           ))}
           <a 
-            href="https://wa.me/525579798650"
+            href="https://wa.me/525561039849"
             target="_blank" 
             rel="noopener noreferrer"
             onClick={() => setIsMenuOpen(false)}
@@ -461,7 +461,7 @@ const Contact = () => {
                  <Phone size={20} />
                </div>
                <p className="text-gray-400 text-sm uppercase tracking-wider mb-1">Teléfono</p>
-               <a href="tel:+525579798650" className="text-white hover:text-gold-500 transition-colors">+52 55 7979 8650</a>
+               <a href="tel:+525561039849" className="text-white hover:text-gold-500 transition-colors">+52 55 6103 9849</a>
             </div>
 
             <div className="flex flex-col items-center">
